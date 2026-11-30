@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-11-29T20:06:05.899904Z",
+  "last_updated": "2026-11-30T06:59:29.070128Z",
   "items": [
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
