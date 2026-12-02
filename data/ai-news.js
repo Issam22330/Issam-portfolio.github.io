@@ -1,6 +1,22 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-01T01:24:45.004964Z",
+  "last_updated": "2026-12-02T10:22:39.277851Z",
   "items": [
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-01T15:56:55Z",
+      "short_summary": "",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-01T15:50:26Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
     {
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -16,14 +32,6 @@ window.aiNewsData = {
       "published_at": "2026-11-30T17:00:00Z",
       "short_summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
       "tag": "NEWS"
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-11-30T16:17:39Z",
-      "short_summary": "",
-      "tag": "MODEL"
     },
     {
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -78,14 +86,6 @@ window.aiNewsData = {
       "url": "https://huggingface.co/blog/training-swarms",
       "source": "Hugging Face Blog",
       "published_at": "2026-11-26T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-11-25T10:22:09Z",
       "short_summary": "",
       "tag": "NEWS"
     },
