@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-06T06:29:59.515617Z",
+  "last_updated": "2026-12-06T20:01:14.762770Z",
   "items": [
     {
       "title": "Ash: a leading Physical AI model built for the edge",
