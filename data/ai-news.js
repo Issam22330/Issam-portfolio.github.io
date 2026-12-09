@@ -1,101 +1,101 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-08T23:16:17.997638Z",
+  "last_updated": "2026-12-09T10:19:42.695034Z",
   "items": [
     {
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-08T20:06:21Z",
-      "short_summary": "",
-      "tag": "NEWS"
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.11759v1 Announce Type: new \nAbstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precisio...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-08T17:00:00Z",
-      "short_summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "tag": "MODEL"
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "url": "https://arxiv.org/abs/2612.11765",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.11765v1 Announce Type: new \nAbstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close ...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-08T17:00:00Z",
-      "short_summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "tag": "NEWS"
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.11766v1 Announce Type: new \nAbstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-08T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.11771v1 Announce Type: new \nAbstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-07T18:00:00Z",
-      "short_summary": "Abstract intersecting boxes",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-07T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-04T15:30:06Z",
-      "short_summary": "",
-      "tag": "MODEL"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-04T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-03T18:00:00Z",
-      "short_summary": "Mid-conversation instruction and tool changes preview",
-      "tag": "NEWS"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-03T17:00:00Z",
-      "short_summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "url": "https://arxiv.org/abs/2612.11820",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revi...",
       "tag": "BREAKING"
     },
     {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-03T14:00:00Z",
-      "short_summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a...",
-      "tag": "NEWS"
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.11826v1 Announce Type: new \nAbstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Mode...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-03T05:01:31Z",
-      "short_summary": "",
-      "tag": "NEWS"
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "url": "https://arxiv.org/abs/2612.11856",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.11856v1 Announce Type: new \nAbstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across it...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "url": "https://arxiv.org/abs/2612.11870",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.11870v1 Announce Type: new \nAbstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aer...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
+      "url": "https://arxiv.org/abs/2508.19308",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2508.19308v1 Announce Type: cross \nAbstract: Infant cry detection is a crucial component of baby care system. In this paper, we propose a lightweight and robust method for...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+      "url": "https://arxiv.org/abs/2612.02142",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.02142v1 Announce Type: cross \nAbstract: Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Arrow as Anchor: Inductive-Bias Guided Reaction Parsing for Chemical Diagrams",
+      "url": "https://arxiv.org/abs/2612.09038",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.09038v1 Announce Type: cross \nAbstract: Chemical reaction diagram parsing converts diagrams in patents and scientific articles into machine-readable structured reacti...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Coarse complexity hides long-lived memory in confined non-commutative random walks",
+      "url": "https://arxiv.org/abs/2612.09719",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-09T05:00:00Z",
+      "short_summary": "arXiv:2612.09719v1 Announce Type: cross \nAbstract: Artificial intelligence agents increasingly carry out multistep tasks that require successive tool calls and feedback. To avoi...",
+      "tag": "RESEARCH"
     }
   ]
 };
