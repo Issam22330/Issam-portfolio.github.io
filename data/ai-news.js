@@ -1,6 +1,38 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-09T10:19:42.695034Z",
+  "last_updated": "2026-12-10T02:36:22.724443Z",
   "items": [
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-09T22:30:00Z",
+      "short_summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Verce...",
+      "tag": "NEWS"
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-09T19:14:53Z",
+      "short_summary": "",
+      "tag": "MODEL"
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-09T17:04:49Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-09T17:00:00Z",
+      "short_summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "tag": "RESEARCH"
+    },
     {
       "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
       "url": "https://arxiv.org/abs/2612.11759",
@@ -63,38 +95,6 @@ window.aiNewsData = {
       "source": "arXiv cs.AI",
       "published_at": "2026-12-09T05:00:00Z",
       "short_summary": "arXiv:2612.11870v1 Announce Type: new \nAbstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aer...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
-      "url": "https://arxiv.org/abs/2508.19308",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2508.19308v1 Announce Type: cross \nAbstract: Infant cry detection is a crucial component of baby care system. In this paper, we propose a lightweight and robust method for...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
-      "url": "https://arxiv.org/abs/2612.02142",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.02142v1 Announce Type: cross \nAbstract: Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Arrow as Anchor: Inductive-Bias Guided Reaction Parsing for Chemical Diagrams",
-      "url": "https://arxiv.org/abs/2612.09038",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.09038v1 Announce Type: cross \nAbstract: Chemical reaction diagram parsing converts diagrams in patents and scientific articles into machine-readable structured reacti...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Coarse complexity hides long-lived memory in confined non-commutative random walks",
-      "url": "https://arxiv.org/abs/2612.09719",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.09719v1 Announce Type: cross \nAbstract: Artificial intelligence agents increasingly carry out multistep tasks that require successive tool calls and feedback. To avoi...",
       "tag": "RESEARCH"
     }
   ]
