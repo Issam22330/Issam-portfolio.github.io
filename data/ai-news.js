@@ -1,6 +1,86 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-10T02:36:22.724443Z",
+  "last_updated": "2026-12-11T05:30:45.532191Z",
   "items": [
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-10T19:15:09Z",
+      "short_summary": "",
+      "tag": "MODEL"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-10T17:00:00Z",
+      "short_summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-10T17:00:00Z",
+      "short_summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-10T17:00:00Z",
+      "short_summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-10T16:00:00Z",
+      "short_summary": "A barn in a grass field",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-10T15:05:52Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-10T09:18:08Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-10T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-10T00:00:00Z",
+      "short_summary": "",
+      "tag": "MODEL"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-10T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
     {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -16,86 +96,6 @@ window.aiNewsData = {
       "published_at": "2026-12-09T19:14:53Z",
       "short_summary": "",
       "tag": "MODEL"
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-09T17:04:49Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-09T17:00:00Z",
-      "short_summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.11759v1 Announce Type: new \nAbstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precisio...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "url": "https://arxiv.org/abs/2612.11765",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.11765v1 Announce Type: new \nAbstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close ...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.11766v1 Announce Type: new \nAbstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.11771v1 Announce Type: new \nAbstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revi...",
-      "tag": "BREAKING"
-    },
-    {
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "url": "https://arxiv.org/abs/2612.11826",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.11826v1 Announce Type: new \nAbstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Mode...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "url": "https://arxiv.org/abs/2612.11856",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.11856v1 Announce Type: new \nAbstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across it...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "url": "https://arxiv.org/abs/2612.11870",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-09T05:00:00Z",
-      "short_summary": "arXiv:2612.11870v1 Announce Type: new \nAbstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aer...",
-      "tag": "RESEARCH"
     }
   ]
 };
