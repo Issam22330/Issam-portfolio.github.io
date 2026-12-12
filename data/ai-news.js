@@ -1,6 +1,22 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-11T05:30:45.532191Z",
+  "last_updated": "2026-12-12T05:25:22.150597Z",
   "items": [
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-11T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-11T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
     {
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -80,22 +96,6 @@ window.aiNewsData = {
       "published_at": "2026-12-10T00:00:00Z",
       "short_summary": "",
       "tag": "NEWS"
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-09T22:30:00Z",
-      "short_summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Verce...",
-      "tag": "NEWS"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-09T19:14:53Z",
-      "short_summary": "",
-      "tag": "MODEL"
     }
   ]
 };
