@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-12T05:25:22.150597Z",
+  "last_updated": "2026-12-13T04:01:39.782706Z",
   "items": [
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
