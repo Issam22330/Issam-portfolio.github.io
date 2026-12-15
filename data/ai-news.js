@@ -1,6 +1,14 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-14T03:28:25.532209Z",
+  "last_updated": "2026-12-15T09:43:14.444131Z",
   "items": [
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-14T21:49:44Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
@@ -88,14 +96,6 @@ window.aiNewsData = {
       "published_at": "2026-12-10T00:00:00Z",
       "short_summary": "",
       "tag": "MODEL"
-    },
-    {
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-10T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
     }
   ]
 };
