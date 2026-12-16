@@ -1,13 +1,77 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-15T09:43:14.444131Z",
+  "last_updated": "2026-12-16T05:41:53.701850Z",
   "items": [
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face Blog",
-      "published_at": "2026-12-14T21:49:44Z",
+      "published_at": "2026-12-15T18:00:53Z",
+      "short_summary": "",
+      "tag": "MODEL"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T18:00:00Z",
+      "short_summary": "a video showing the flow launch film",
+      "tag": "NEWS"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T17:30:00Z",
+      "short_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arr...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T15:47:52Z",
+      "short_summary": "",
+      "tag": "ROBOTICS"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T15:13:08Z",
+      "short_summary": "",
+      "tag": "MODEL"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T15:00:00Z",
+      "short_summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "tag": "NEWS"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T14:00:00Z",
+      "short_summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T00:00:00Z",
       "short_summary": "",
       "tag": "NEWS"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T00:00:00Z",
+      "short_summary": "",
+      "tag": "MODEL"
     },
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -26,76 +90,12 @@ window.aiNewsData = {
       "tag": "NEWS"
     },
     {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-10T19:15:09Z",
-      "short_summary": "",
-      "tag": "MODEL"
-    },
-    {
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "Google AI Blog",
       "published_at": "2026-12-10T17:00:00Z",
       "short_summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "tag": "NEWS"
-    },
-    {
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-10T17:00:00Z",
-      "short_summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-10T17:00:00Z",
-      "short_summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-10T16:00:00Z",
-      "short_summary": "A barn in a grass field",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-10T15:05:52Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-10T09:18:08Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-10T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-10T00:00:00Z",
-      "short_summary": "",
-      "tag": "MODEL"
     }
   ]
 };
