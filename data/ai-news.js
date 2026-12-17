@@ -1,101 +1,101 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-17T05:04:36.223466Z",
+  "last_updated": "2026-12-17T17:46:03.666106Z",
   "items": [
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "source": "Google AI Blog",
-      "published_at": "2026-12-16T16:00:00Z",
-      "short_summary": "Gemini Titanium logo on a metallic blue background",
+      "published_at": "2026-12-17T17:00:00Z",
+      "short_summary": "EmbeddingGemma for Biomedicine",
       "tag": "NEWS"
     },
     {
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-16T12:20:44Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-16T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T18:00:53Z",
-      "short_summary": "",
-      "tag": "MODEL"
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "source": "Google AI Blog",
-      "published_at": "2026-12-15T18:00:00Z",
-      "short_summary": "a video showing the flow launch film",
+      "published_at": "2026-12-17T17:00:00Z",
+      "short_summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "tag": "NEWS"
     },
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "source": "Google AI Blog",
-      "published_at": "2026-12-15T17:30:00Z",
-      "short_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arr...",
+      "published_at": "2026-12-17T14:00:00Z",
+      "short_summary": "Scrolling collage of various artistic works",
+      "tag": "NEWS"
+    },
+    {
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00Z",
+      "short_summary": "arXiv:2612.25152v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain...",
       "tag": "RESEARCH"
     },
     {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T15:47:52Z",
-      "short_summary": "",
-      "tag": "ROBOTICS"
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00Z",
+      "short_summary": "arXiv:2612.25160v1 Announce Type: new \nAbstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent stud...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T15:13:08Z",
-      "short_summary": "",
-      "tag": "MODEL"
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00Z",
+      "short_summary": "arXiv:2612.25177v1 Announce Type: new \nAbstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-15T15:00:00Z",
-      "short_summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-      "tag": "NEWS"
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00Z",
+      "short_summary": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermed...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-15T14:00:00Z",
-      "short_summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "tag": "NEWS"
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00Z",
+      "short_summary": "arXiv:2612.25217v1 Announce Type: new \nAbstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural ...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "url": "https://arxiv.org/abs/2612.25247",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00Z",
+      "short_summary": "arXiv:2612.25247v1 Announce Type: new \nAbstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and deman...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T00:00:00Z",
-      "short_summary": "",
-      "tag": "MODEL"
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://arxiv.org/abs/2612.25282",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00Z",
+      "short_summary": "arXiv:2612.25282v1 Announce Type: new \nAbstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "url": "https://arxiv.org/abs/2612.25352",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00Z",
+      "short_summary": "arXiv:2612.25352v1 Announce Type: new \nAbstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), an...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+      "url": "https://arxiv.org/abs/2612.25357",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00Z",
+      "short_summary": "arXiv:2612.25357v1 Announce Type: new \nAbstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with ...",
+      "tag": "RESEARCH"
     }
   ]
 };
