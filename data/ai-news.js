@@ -1,6 +1,30 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-17T17:46:03.666106Z",
+  "last_updated": "2026-12-18T04:31:36.063394Z",
   "items": [
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T22:51:03Z",
+      "short_summary": "",
+      "tag": "MODEL"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T19:24:18Z",
+      "short_summary": "",
+      "tag": "MODEL"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T17:52:43Z",
+      "short_summary": "",
+      "tag": "MODEL"
+    },
     {
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -71,30 +95,6 @@ window.aiNewsData = {
       "source": "arXiv cs.AI",
       "published_at": "2026-12-17T05:00:00Z",
       "short_summary": "arXiv:2612.25247v1 Announce Type: new \nAbstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and deman...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "url": "https://arxiv.org/abs/2612.25282",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-17T05:00:00Z",
-      "short_summary": "arXiv:2612.25282v1 Announce Type: new \nAbstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-      "url": "https://arxiv.org/abs/2612.25352",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-17T05:00:00Z",
-      "short_summary": "arXiv:2612.25352v1 Announce Type: new \nAbstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), an...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-      "url": "https://arxiv.org/abs/2612.25357",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-17T05:00:00Z",
-      "short_summary": "arXiv:2612.25357v1 Announce Type: new \nAbstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with ...",
       "tag": "RESEARCH"
     }
   ]
