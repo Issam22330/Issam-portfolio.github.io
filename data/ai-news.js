@@ -1,6 +1,14 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-18T17:30:00.469533Z",
+  "last_updated": "2026-12-19T04:25:51.102749Z",
   "items": [
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-18T16:00:00Z",
+      "short_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "tag": "RESEARCH"
+    },
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -87,14 +95,6 @@ window.aiNewsData = {
       "source": "arXiv cs.AI",
       "published_at": "2026-12-18T05:00:00Z",
       "short_summary": "arXiv:2612.27575v1 Announce Type: new \nAbstract: Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, ero...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
-      "url": "https://arxiv.org/abs/2612.27611",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-18T05:00:00Z",
-      "short_summary": "arXiv:2612.27611v1 Announce Type: new \nAbstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effect...",
       "tag": "RESEARCH"
     }
   ]
