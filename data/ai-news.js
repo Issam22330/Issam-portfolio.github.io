@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-20T16:59:39.614234Z",
+  "last_updated": "2026-12-21T04:40:05.182949Z",
   "items": [
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
