@@ -1,101 +1,101 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-22T18:55:09.163218Z",
+  "last_updated": "2026-12-23T05:16:53.046938Z",
   "items": [
     {
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "url": "https://arxiv.org/abs/2612.31364",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and ot...",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-21T18:12:39Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-21T17:08:49Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-21T16:00:00Z",
+      "short_summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-18T16:00:00Z",
+      "short_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "tag": "RESEARCH"
     },
     {
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "url": "https://arxiv.org/abs/2612.31382",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31382v1 Announce Type: new \nAbstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort re...",
-      "tag": "RESEARCH"
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-18T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
     },
     {
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "url": "https://arxiv.org/abs/2612.31455",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31455v1 Announce Type: new \nAbstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is e...",
-      "tag": "RESEARCH"
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T19:24:18Z",
+      "short_summary": "",
+      "tag": "MODEL"
     },
     {
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "url": "https://arxiv.org/abs/2612.31466",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31466v1 Announce Type: new \nAbstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Exis...",
-      "tag": "RESEARCH"
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T17:52:43Z",
+      "short_summary": "",
+      "tag": "MODEL"
     },
     {
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "url": "https://arxiv.org/abs/2612.31511",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31511v1 Announce Type: new \nAbstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storyt...",
-      "tag": "RESEARCH"
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-17T17:00:00Z",
+      "short_summary": "EmbeddingGemma for Biomedicine",
+      "tag": "NEWS"
     },
     {
-      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-      "url": "https://arxiv.org/abs/2612.31537",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31537v1 Announce Type: new \nAbstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use ...",
-      "tag": "RESEARCH"
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-17T17:00:00Z",
+      "short_summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "tag": "NEWS"
     },
     {
-      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
-      "url": "https://arxiv.org/abs/2612.31555",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31555v1 Announce Type: new \nAbstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelmin...",
-      "tag": "RESEARCH"
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-17T14:00:00Z",
+      "short_summary": "Scrolling collage of various artistic works",
+      "tag": "NEWS"
     },
     {
-      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-      "url": "https://arxiv.org/abs/2612.31562",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31562v1 Announce Type: new \nAbstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect info...",
-      "tag": "RESEARCH"
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
     },
     {
-      "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
-      "url": "https://arxiv.org/abs/2612.31608",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31608v1 Announce Type: new \nAbstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the f...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
-      "url": "https://arxiv.org/abs/2612.31618",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31618v1 Announce Type: new \nAbstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
-      "url": "https://arxiv.org/abs/2612.31632",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31632v1 Announce Type: new \nAbstract: We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
-      "url": "https://arxiv.org/abs/2612.31674",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-22T05:00:00Z",
-      "short_summary": "arXiv:2612.31674v1 Announce Type: new \nAbstract: Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In par...",
-      "tag": "RESEARCH"
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
     }
   ]
 };
