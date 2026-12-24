@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-23T18:47:49.694026Z",
+  "last_updated": "2026-12-24T05:22:38.964436Z",
   "items": [
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
