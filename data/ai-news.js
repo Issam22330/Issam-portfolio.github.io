@@ -1,101 +1,101 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-24T05:22:38.964436Z",
+  "last_updated": "2026-12-24T18:26:59.050028Z",
   "items": [
     {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-21T18:12:39Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-21T17:08:49Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-21T16:00:00Z",
-      "short_summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-18T16:00:00Z",
-      "short_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+      "url": "https://arxiv.org/abs/2612.37772",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37772v1 Announce Type: new \nAbstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the exter...",
       "tag": "RESEARCH"
     },
     {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-18T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
+      "title": "When Decodable Grid States Fail to Compose",
+      "url": "https://arxiv.org/abs/2612.37803",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37803v1 Announce Type: new \nAbstract: Can a model compute the right intermediate result and still fail to use it? Models often struggle to combine operations they hav...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T19:24:18Z",
-      "short_summary": "",
-      "tag": "MODEL"
+      "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+      "url": "https://arxiv.org/abs/2612.37828",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37828v1 Announce Type: new \nAbstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclu...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T17:52:43Z",
-      "short_summary": "",
-      "tag": "MODEL"
+      "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
+      "url": "https://arxiv.org/abs/2612.37870",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37870v1 Announce Type: new \nAbstract: Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design. These prob...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T17:00:00Z",
-      "short_summary": "EmbeddingGemma for Biomedicine",
-      "tag": "NEWS"
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "url": "https://arxiv.org/abs/2612.37874",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37874v1 Announce Type: new \nAbstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and L...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T17:00:00Z",
-      "short_summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "tag": "NEWS"
+      "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+      "url": "https://arxiv.org/abs/2612.37880",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T14:00:00Z",
-      "short_summary": "Scrolling collage of various artistic works",
-      "tag": "NEWS"
+      "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+      "url": "https://arxiv.org/abs/2612.37893",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37893v1 Announce Type: new \nAbstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic rel...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "url": "https://arxiv.org/abs/2612.37926",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the inform...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
+      "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
+      "url": "https://arxiv.org/abs/2612.37934",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37934v1 Announce Type: new \nAbstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler pri...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+      "url": "https://arxiv.org/abs/2612.37948",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37948v1 Announce Type: new \nAbstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like Ten...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Higher-order Lie group solvers for protein backbone generative models",
+      "url": "https://arxiv.org/abs/2612.37989",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37989v1 Announce Type: new \nAbstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution ...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning",
+      "url": "https://arxiv.org/abs/2612.37991",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T05:00:00Z",
+      "short_summary": "arXiv:2612.37991v1 Announce Type: new \nAbstract: Industrial text-classification fleets are built and maintained through an active-learning loop that solicits human labels until ...",
+      "tag": "RESEARCH"
     }
   ]
 };
