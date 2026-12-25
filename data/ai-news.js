@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-25T05:05:41.560948Z",
+  "last_updated": "2026-12-25T18:28:47.469963Z",
   "items": [
     {
       "title": "(Why) Are AI Models Dishonest?",
