@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-26T17:28:46.895758Z",
+  "last_updated": "2026-12-27T04:52:24.191515Z",
   "items": [
     {
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
