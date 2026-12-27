@@ -1,101 +1,101 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-27T04:52:24.191515Z",
+  "last_updated": "2026-12-27T17:52:38.541493Z",
   "items": [
     {
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biologic...",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-21T18:12:39Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-21T17:08:49Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-21T16:00:00Z",
+      "short_summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-18T16:00:00Z",
+      "short_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "tag": "RESEARCH"
     },
     {
-      "title": "Safe Automated Research",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the auto...",
-      "tag": "RESEARCH"
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-18T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
     },
     {
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39824v1 Announce Type: new \nAbstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (...",
-      "tag": "RESEARCH"
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T19:24:18Z",
+      "short_summary": "",
+      "tag": "MODEL"
     },
     {
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "url": "https://arxiv.org/abs/2612.39826",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39826v1 Announce Type: new \nAbstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identifica...",
-      "tag": "RESEARCH"
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T17:52:43Z",
+      "short_summary": "",
+      "tag": "MODEL"
     },
     {
-      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "url": "https://arxiv.org/abs/2612.39836",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39836v1 Announce Type: new \nAbstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. Th...",
-      "tag": "RESEARCH"
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-17T17:00:00Z",
+      "short_summary": "EmbeddingGemma for Biomedicine",
+      "tag": "NEWS"
     },
     {
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "url": "https://arxiv.org/abs/2612.39837",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39837v1 Announce Type: new \nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, ye...",
-      "tag": "RESEARCH"
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-17T17:00:00Z",
+      "short_summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "tag": "NEWS"
     },
     {
-      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-      "url": "https://arxiv.org/abs/2612.39856",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39856v1 Announce Type: new \nAbstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is ...",
-      "tag": "RESEARCH"
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-17T14:00:00Z",
+      "short_summary": "Scrolling collage of various artistic works",
+      "tag": "NEWS"
     },
     {
-      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-      "url": "https://arxiv.org/abs/2612.39857",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39857v1 Announce Type: new \nAbstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph...",
-      "tag": "RESEARCH"
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
     },
     {
-      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-      "url": "https://arxiv.org/abs/2612.39907",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39907v1 Announce Type: new \nAbstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing ...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-      "url": "https://arxiv.org/abs/2612.39937",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39937v1 Announce Type: new \nAbstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
-      "url": "https://arxiv.org/abs/2612.39938",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39938v1 Announce Type: new \nAbstract: We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem ...",
-      "tag": "RESEARCH"
-    },
-    {
-      "title": "Inference-Time Attention Manipulation",
-      "url": "https://arxiv.org/abs/2612.39943",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-26T05:00:00Z",
-      "short_summary": "arXiv:2612.39943v1 Announce Type: new \nAbstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured ...",
-      "tag": "RESEARCH"
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
     }
   ]
 };
