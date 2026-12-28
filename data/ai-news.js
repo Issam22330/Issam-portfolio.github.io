@@ -1,6 +1,14 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-28T05:20:00.930595Z",
+  "last_updated": "2026-12-28T22:07:26.054478Z",
   "items": [
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-28T16:00:00Z",
+      "short_summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "tag": "NEWS"
+    },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -84,14 +92,6 @@ window.aiNewsData = {
     {
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
       "source": "Hugging Face Blog",
       "published_at": "2026-12-17T00:00:00Z",
       "short_summary": "",
