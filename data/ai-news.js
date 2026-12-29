@@ -1,6 +1,22 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-29T06:24:19.953685Z",
+  "last_updated": "2026-12-29T19:43:40.881531Z",
   "items": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-29T15:00:00Z",
+      "short_summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "tag": "BREAKING"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-29T15:00:00Z",
+      "short_summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "tag": "BREAKING"
+    },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -79,22 +95,6 @@ window.aiNewsData = {
       "source": "Google AI Blog",
       "published_at": "2026-12-17T17:00:00Z",
       "short_summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "tag": "NEWS"
-    },
-    {
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T14:00:00Z",
-      "short_summary": "Scrolling collage of various artistic works",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T00:00:00Z",
-      "short_summary": "",
       "tag": "NEWS"
     }
   ]
