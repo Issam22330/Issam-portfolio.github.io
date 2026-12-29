@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-28T22:07:26.054478Z",
+  "last_updated": "2026-12-29T06:24:19.953685Z",
   "items": [
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
