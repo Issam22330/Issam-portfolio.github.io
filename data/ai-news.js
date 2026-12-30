@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-29T19:43:40.881531Z",
+  "last_updated": "2026-12-30T05:30:23.862931Z",
   "items": [
     {
       "title": "60 of our biggest announcements in 2026",
