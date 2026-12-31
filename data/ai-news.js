@@ -1,6 +1,14 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-31T05:32:31.897958Z",
+  "last_updated": "2026-12-31T19:38:20.925012Z",
   "items": [
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-30T00:00:00Z",
+      "short_summary": "",
+      "tag": "NEWS"
+    },
     {
       "title": "60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -87,14 +95,6 @@ window.aiNewsData = {
       "source": "Google AI Blog",
       "published_at": "2026-12-17T17:00:00Z",
       "short_summary": "EmbeddingGemma for Biomedicine",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T17:00:00Z",
-      "short_summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "tag": "NEWS"
     }
   ]
