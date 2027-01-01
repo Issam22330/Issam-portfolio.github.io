@@ -1,11 +1,11 @@
 window.aiNewsData = {
-  "last_updated": "2027-01-01T05:53:09.140914Z",
+  "last_updated": "2027-01-01T19:34:42.696351Z",
   "items": [
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "source": "Hugging Face Blog",
-      "published_at": "2026-12-30T00:00:00Z",
+      "published_at": "2026-12-31T00:00:00Z",
       "short_summary": "",
       "tag": "NEWS"
     },
