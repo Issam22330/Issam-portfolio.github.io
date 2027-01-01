@@ -1,5 +1,5 @@
 window.aiNewsData = {
-  "last_updated": "2026-12-31T19:38:20.925012Z",
+  "last_updated": "2027-01-01T05:53:09.140914Z",
   "items": [
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
