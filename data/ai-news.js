@@ -1,101 +1,101 @@
 window.aiNewsData = {
-  "last_updated": "2027-01-01T19:34:42.696351Z",
+  "last_updated": "2027-01-02T05:21:19.696264Z",
   "items": [
     {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-31T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-29T15:00:00Z",
-      "short_summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-      "tag": "BREAKING"
-    },
-    {
-      "title": "The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-29T15:00:00Z",
-      "short_summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-      "tag": "BREAKING"
-    },
-    {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-28T16:00:00Z",
-      "short_summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-21T18:12:39Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-21T17:08:49Z",
-      "short_summary": "",
-      "tag": "NEWS"
-    },
-    {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-21T16:00:00Z",
-      "short_summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-18T16:00:00Z",
-      "short_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49216v1 Announce Type: new \nAbstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on...",
       "tag": "RESEARCH"
     },
     {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-18T00:00:00Z",
-      "short_summary": "",
-      "tag": "NEWS"
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49247v1 Announce Type: new \nAbstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), prote...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T19:24:18Z",
-      "short_summary": "",
-      "tag": "MODEL"
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49257v1 Announce Type: new \nAbstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formal...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T17:52:43Z",
-      "short_summary": "",
-      "tag": "MODEL"
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to ...",
+      "tag": "RESEARCH"
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T17:00:00Z",
-      "short_summary": "EmbeddingGemma for Biomedicine",
-      "tag": "NEWS"
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49305v1 Announce Type: new \nAbstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, o...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for t...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49312v1 Announce Type: new \nAbstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (L...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, re...",
+      "tag": "BREAKING"
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49351v1 Announce Type: new \nAbstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its inpu...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49353v1 Announce Type: new \nAbstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attemp...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49363v1 Announce Type: new \nAbstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge t...",
+      "tag": "RESEARCH"
+    },
+    {
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T05:00:00Z",
+      "short_summary": "arXiv:2612.49391v1 Announce Type: new \nAbstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. ...",
+      "tag": "RESEARCH"
     }
   ]
 };
